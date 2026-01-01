@@ -1,0 +1,148 @@
+{
+  "nodes": [
+    {
+      "id": "1",
+      "label": "Frontend Development",
+      "description": "The main topic covering all aspects of frontend development including frameworks, tools, and best practices.",
+      "summary": "Main topic: Frontend Development",
+      "metadata": {
+        "category": "Main Topic",
+        "priority": "High",
+        "notes": "This is the root node of the mindmap"
+      }
+    },
+    {
+      "id": "2",
+      "label": "React.js",
+      "description": "A popular JavaScript library for building user interfaces. React uses a component-based architecture and virtual DOM for efficient rendering.",
+      "summary": "JavaScript library for UI",
+      "metadata": {
+        "category": "Framework",
+        "priority": "High",
+        "notes": "Component-based, uses virtual DOM"
+      },
+      "parentId": "1"
+    },
+    {
+      "id": "3",
+      "label": "Vue.js",
+      "description": "A progressive JavaScript framework for building user interfaces. Vue is known for its gentle learning curve and excellent documentation.",
+      "summary": "Progressive JavaScript framework",
+      "metadata": {
+        "category": "Framework",
+        "priority": "Medium",
+        "notes": "Easy to learn, great docs"
+      },
+      "parentId": "1"
+    },
+    {
+      "id": "4",
+      "label": "Angular",
+      "description": "A platform and framework for building single-page client applications using HTML and TypeScript. Angular provides a complete solution for enterprise applications.",
+      "summary": "Full-featured TypeScript framework",
+      "metadata": {
+        "category": "Framework",
+        "priority": "Medium",
+        "notes": "Enterprise-grade solution"
+      },
+      "parentId": "1"
+    },
+    {
+      "id": "5",
+      "label": "Components",
+      "description": "Reusable pieces of UI that encapsulate functionality and styling. Components are the building blocks of React applications.",
+      "summary": "Reusable UI building blocks",
+      "metadata": {
+        "category": "Concept",
+        "priority": "High",
+        "notes": "Core React concept"
+      },
+      "parentId": "2"
+    },
+    {
+      "id": "6",
+      "label": "Hooks",
+      "description": "Functions that let you use state and other React features in functional components. Examples include useState, useEffect, and useContext.",
+      "summary": "React state and lifecycle management",
+      "metadata": {
+        "category": "Concept",
+        "priority": "High",
+        "notes": "Modern React pattern"
+      },
+      "parentId": "2"
+    },
+    {
+      "id": "7",
+      "label": "State Management",
+      "description": "Techniques and libraries for managing application state. Options include Redux, Zustand, Context API, and Recoil.",
+      "summary": "Managing app state",
+      "metadata": {
+        "category": "Concept",
+        "priority": "High",
+        "notes": "Critical for complex apps"
+      },
+      "parentId": "2"
+    },
+    {
+      "id": "8",
+      "label": "Redux",
+      "description": "A predictable state container for JavaScript apps. Redux helps manage global state in a centralized store.",
+      "summary": "Centralized state management",
+      "metadata": {
+        "category": "Library",
+        "priority": "Medium",
+        "notes": "Popular but can be verbose"
+      },
+      "parentId": "7"
+    },
+    {
+      "id": "9",
+      "label": "Context API",
+      "description": "React's built-in solution for sharing state across components without prop drilling. Simpler than Redux for many use cases.",
+      "summary": "Built-in React state sharing",
+      "metadata": {
+        "category": "Library",
+        "priority": "High",
+        "notes": "No extra dependencies"
+      },
+      "parentId": "7"
+    },
+    {
+      "id": "10",
+      "label": "Build Tools",
+      "description": "Tools that help compile, bundle, and optimize your code for production. Essential for modern frontend development.",
+      "summary": "Code compilation and bundling",
+      "metadata": {
+        "category": "Tools",
+        "priority": "High",
+        "notes": "Required for production"
+      },
+      "parentId": "1"
+    },
+    {
+      "id": "11",
+      "label": "Webpack",
+      "description": "A powerful module bundler that processes and bundles JavaScript modules and assets.",
+      "summary": "Module bundler",
+      "metadata": {
+        "category": "Tool",
+        "priority": "Medium",
+        "notes": "Industry standard"
+      },
+      "parentId": "10"
+    },
+    {
+      "id": "12",
+      "label": "Vite",
+      "description": "A next-generation frontend build tool that provides fast development server and optimized production builds.",
+      "summary": "Fast modern build tool",
+      "metadata": {
+        "category": "Tool",
+        "priority": "High",
+        "notes": "Very fast HMR"
+      },
+      "parentId": "10"
+    }
+  ]
+}
+
